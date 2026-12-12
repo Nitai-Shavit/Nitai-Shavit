@@ -23,4 +23,4 @@ I see AI as a core tool of the job today, and adapting to it is part of staying 
 #### Tools
 Python (NumPy, SciPy, Pandas, Matplotlib, PyTorch) · MATLAB · SQL · JavaScript (Node.js, React) · C# · Java · Flask · MongoDB · Git · Linux
 
-**[My website](SITE_URL)** (projects, case studies, lab reports and CVs) · [LinkedIn](https://www.linkedin.com/in/nitaishavit)
+**[My website](https://nitai-shavit.pages.dev/)** (projects, case studies, lab reports and CVs) · [LinkedIn](https://www.linkedin.com/in/nitaishavit)
